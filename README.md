@@ -30,9 +30,11 @@
 
 ## 📌 Featured Projects
 
-- 🚀 [**PYTHON**](https://github.com/MujtabaAhmad21/PYTHON): A collection of Python mini-projects, utilities, and learning snippets.  
+- 🚀 [**Digit-Recognizer-MLP**](https://github.com/MujtabaAhmad21/Digit-Recognizer-MLP): A neural network (MLP) model for digit classification using the MNIST dataset.  
+- 🐍 [**PYTHON**](https://github.com/MujtabaAhmad21/PYTHON): A collection of Python mini-projects, utilities, and learning snippets.  
 - 🎮 [**John-Rambo-Game**](https://github.com/MujtabaAhmad21/John-Rambo-Game): A 2D game made using C++ — channel your inner warrior!  
-- 🛍️ [**GameStore_Database-System**](https://github.com/MujtabaAhmad21/GameStore_Database-System): A relational database project for managing games, customers, and transactions.
+- 📇 [**Contact-Management-System**](https://github.com/MujtabaAhmad21/Contact-Management-System): A C++ based system to manage, search, and organize contacts efficiently.  
+- 🛍️ [**GameStore_Database-System**](https://github.com/MujtabaAhmad21/GameStore_Database-System): A relational database project for managing games, customers, and transactions.  
 
 ---
 
@@ -57,4 +59,3 @@
 
 > *"Code is poetry. Each line is a stroke, every algorithm a rhythm."*  
 > — Mujtaba Ahmad
-
